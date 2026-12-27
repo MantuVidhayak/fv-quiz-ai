@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FV Quiz AI</string>
+    <string name="accessibility_desc">Reads quiz questions on screen to show the A/B/C/D/E floating badge.</string>
+</resources>
